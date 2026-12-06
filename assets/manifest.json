@@ -27,6 +27,7 @@
   "s16-report-form": { "name": "빈 한글 결과보고서 양식", "file": "assets/s16-report-form.png", "usedIn": ["s16"], "status": "missing" },
   "s17-demo": { "name": "한글 보고서 자동 작성 시연", "file": "assets/s17-demo.mp4", "usedIn": ["s17"], "status": "present" },
   "s17-poster": { "name": "한글 보고서 시연 포스터", "file": "assets/s17-poster.png", "usedIn": ["s17"], "status": "present" },
+  "s17-report-page": { "name": "완성된 한글 결과보고서", "file": "assets/s17-report-page.png", "usedIn": ["s17"], "status": "present" },
   "s18-meeting-first": { "name": "시청 1차 미팅 사진", "file": "assets/s18-meeting1.png", "usedIn": ["s18"], "status": "present" },
   "s18-meeting-second": { "name": "시청 2차 미팅 사진", "file": "assets/s18-meeting2.png", "usedIn": ["s18"], "status": "present" },
   "s18-feedback": { "name": "시청 화면 개선 요청 문서", "file": "assets/s18-feedback.png", "usedIn": ["s18"], "status": "missing" },
