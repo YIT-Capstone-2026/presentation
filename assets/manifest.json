@@ -30,8 +30,8 @@
   "s17-report-page": { "name": "완성된 한글 결과보고서", "file": "assets/s17-report-page.png", "usedIn": ["s17"], "status": "present" },
   "s18-meeting-first": { "name": "시청 1차 미팅 사진", "file": "assets/s18-meeting1.png", "usedIn": ["s18"], "status": "present" },
   "s18-meeting-second": { "name": "시청 2차 미팅 사진", "file": "assets/s18-meeting2.png", "usedIn": ["s18"], "status": "present" },
-  "s18-feedback": { "name": "시청 화면 개선 요청 문서", "file": "assets/s18-feedback.png", "usedIn": ["s18"], "status": "missing" },
-  "s18-ui-before": { "name": "개선 전 서비스 화면", "file": "assets/s18-ui-before.png", "usedIn": ["s18"], "status": "missing" },
-  "s18-ui-after": { "name": "개선 후 서비스 화면", "file": "assets/s18-ui-after.png", "usedIn": ["s18"], "status": "missing" },
+  "s18-feedback": { "name": "시청 화면 개선 요청 문서", "file": "assets/s18-feedback.png", "usedIn": ["s18"], "status": "present", "checkmarks": [[3.8, 43.4], [3.8, 68.3], [3.8, 86.7]] },
+  "s18-ui-before": { "name": "개선 전 서비스 화면", "file": "assets/s18-ui-before.png", "usedIn": ["s18"], "status": "present" },
+  "s18-ui-after": { "name": "개선 후 서비스 화면", "file": "assets/s18-ui-after.png", "usedIn": ["s18"], "status": "present" },
   "data-troubleshooting": { "name": "데이터 정제 트러블슈팅", "file": "docs/source/01_데이터정제_트러블슈팅.md", "usedIn": ["s05", "s06", "s07", "s08", "s09", "b01", "b02", "b03", "b04"], "status": "present" }
 }
