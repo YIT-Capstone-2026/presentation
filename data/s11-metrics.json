@@ -1,0 +1,40 @@
+{
+  "executedAt": "2026-12-06T14:53:35+09:00",
+  "inputs": {
+    "hwp": "sangpyeong.hwp",
+    "parcels": "상평산단_필지.gpkg",
+    "georeferencedTiff": "상평_업종별_배치계획도_지리참조.tif",
+    "reference": "상평산단_계획구역_도면작성.gpkg",
+    "referenceLayer": "업종배치_도면기반"
+  },
+  "zones": [
+    {
+      "zone": "도시형산업 유치지구",
+      "iouBefore": 0.8533,
+      "iouAfter": 0.9803,
+      "areaRatioBefore": 0.8938,
+      "areaRatioAfter": 0.9826
+    },
+    {
+      "zone": "주력산업 고도화지구",
+      "iouBefore": 0.8779,
+      "iouAfter": 0.9943,
+      "areaRatioBefore": 0.924,
+      "areaRatioAfter": 0.9972
+    },
+    {
+      "zone": "신성장산업 복합지구",
+      "iouBefore": 0.8209,
+      "iouAfter": 0.9879,
+      "areaRatioBefore": 0.9528,
+      "areaRatioAfter": 1.0
+    },
+    {
+      "zone": "복합구역",
+      "iouBefore": 0.5958,
+      "iouAfter": 0.9995,
+      "areaRatioBefore": 0.8467,
+      "areaRatioAfter": 1.0005
+    }
+  ]
+}
